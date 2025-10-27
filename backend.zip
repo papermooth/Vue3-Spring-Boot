@@ -1,0 +1,1 @@
+{"timestamp":"2025-10-27T02:09:46.734+00:00","status":400,"error":"Bad Request","message":"Invalid Spring Boot version '3.1.0', Spring Boot compatibility range is >=3.4.0","path":"/starter.zip"}
